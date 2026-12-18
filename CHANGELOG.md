@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.06.b (2026-12-18)
+More gallery thumbnails upgraded (Exhibitions, Portraits, Video, Stage) using larger originals already on the site.
+
 ## 1.05.b (2026-12-18)
 The site version is now shown in the footer next to the ⇴ mark (read from version.json; remove when the site is finished).
 
