@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.05.b (2026-12-18)
+The site version is now shown in the footer next to the ⇴ mark (read from version.json; remove when the site is finished).
+
 ## 1.04.b (2026-12-18)
 Gallery thumbnails upgraded to higher-resolution versions where a matching Drive original was available.
 
