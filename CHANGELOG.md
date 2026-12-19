@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.08.b (2026-12-19)
+Uploaded-original batch 2: 7 images in Portraits / Optimism (#1, #2, #5).
+
 ## 1.07.b (2026-12-19)
 Uploaded-original batch 1: 3 images in Portraits / Optimism #3.
 
