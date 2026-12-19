@@ -1,0 +1,35 @@
+{
+  "v": 2,
+  "section": "exhibition",
+  "slug": "test-post",
+  "parent": null,
+  "bg": {
+    "title": "Test",
+    "subtitle": "",
+    "year": "",
+    "credits": "асд",
+    "text": "асда"
+  },
+  "en": {
+    "title": "Тест",
+    "subtitle": "",
+    "year": "",
+    "credits": "асд",
+    "text": "асд"
+  },
+  "videos": [],
+  "images": [
+    {
+      "id": "imxuu4i8z52u",
+      "view": "assets/posts/exhibition-test-post/imxuu4i8z52u.webp",
+      "full": "assets/posts/exhibition-test-post/imxuu4i8z52u-full.webp",
+      "w": 1200,
+      "h": 900
+    }
+  ],
+  "assetDir": "assets/posts/exhibition-test-post",
+  "imported": false,
+  "cover": "assets/posts/exhibition-test-post/cover-imxuu4i8z52u.webp",
+  "ogImage": "assets/posts/exhibition-test-post/og-imxuu4i8z52u.jpg",
+  "coverId": "imxuu4i8z52u"
+}
