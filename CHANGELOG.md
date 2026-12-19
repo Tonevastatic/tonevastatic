@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.09.b (2026-12-19)
+Uploaded-original batch 3: 13 images (Optimism #1 and #4, Raw Confessional Poetry, 3replicate, Neon, The Room of Pleasure, Drawings / Corpus).
+
 ## 1.08.b (2026-12-19)
 Uploaded-original batch 2: 7 images in Portraits / Optimism (#1, #2, #5).
 
