@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.07.b (2026-12-19)
+Uploaded-original batch 1: 3 images in Portraits / Optimism #3.
+
 ## 1.06.b (2026-12-18)
 More gallery thumbnails upgraded (Exhibitions, Portraits, Video, Stage) using larger originals already on the site.
 
