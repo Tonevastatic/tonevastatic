@@ -65,6 +65,27 @@
       "full": "assets/afrodita-6.D_qCxDm1_Z16wq47.webp",
       "w": 400,
       "h": 400
+    },
+    {
+      "id": "imp7",
+      "view": "assets/new-afrodita-2a.hq.webp",
+      "full": "assets/new-afrodita-2a.hqfull.webp",
+      "w": 1800,
+      "h": 1200
+    },
+    {
+      "id": "imp8",
+      "view": "assets/new-afrodita-3b.hq.webp",
+      "full": "assets/new-afrodita-3b.hqfull.webp",
+      "w": 1135,
+      "h": 1800
+    },
+    {
+      "id": "imp9",
+      "view": "assets/new-afrodita-teodora-simova.hq.webp",
+      "full": "assets/new-afrodita-teodora-simova.hqfull.webp",
+      "w": 1800,
+      "h": 1202
     }
   ],
   "assetDir": "assets/posts/stage-if-afrodita-is-a-monster",

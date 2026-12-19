@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.11.b (2026-12-19)
+Added the unmatched uploaded originals as new gallery images: Optimism #1, #2, #3, The Boy from the Last Row, and three images in the Afrodita draft.
+
 ## 1.10.b (2026-12-19)
 Uploaded-original batch 4: 13 images (Stage / The Room of Pleasure and Scenes at Dawning).
 
