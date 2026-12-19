@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.13.b (2026-12-19)
+Published the Afrodita draft as a live Stage post (If Aphrodite was a Monster) with all 6 images in high quality; the temporary duplicates added in 1.11.b/1.12.b were removed.
+
 ## 1.12.b (2026-12-19)
 Added all_covered.jpg to the Afrodita draft.
 

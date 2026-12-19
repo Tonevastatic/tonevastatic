@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "section": "_drafts",
+  "section": "stage",
   "slug": "if-afrodita-is-a-monster",
   "bg": {
     "title": "Ако Афродита е чудовище",
@@ -26,73 +26,45 @@
   "images": [
     {
       "id": "imp1",
-      "view": "assets/afrodita-1.CWBHp_Gy_1IDHBK.webp",
-      "full": "assets/afrodita-1.CWBHp_Gy_1IDHBK.webp",
-      "w": 400,
-      "h": 400
-    },
-    {
-      "id": "imp2",
-      "view": "assets/afrodita-2.D7K9LohQ_Z1AoPpV.webp",
-      "full": "assets/afrodita-2.D7K9LohQ_Z1AoPpV.webp",
-      "w": 400,
-      "h": 400
-    },
-    {
-      "id": "imp3",
-      "view": "assets/afrodita-3.Bm9YRO08_Z8VpjY.webp",
-      "full": "assets/afrodita-3.Bm9YRO08_Z8VpjY.webp",
-      "w": 400,
-      "h": 400
-    },
-    {
-      "id": "imp4",
-      "view": "assets/afrodita-4.DS-y0XT1_ZdjTio.webp",
-      "full": "assets/afrodita-4.DS-y0XT1_ZdjTio.webp",
-      "w": 400,
-      "h": 400
-    },
-    {
-      "id": "imp5",
-      "view": "assets/afrodita-5.DdJeFQWa_Z1EEdr1.webp",
-      "full": "assets/afrodita-5.DdJeFQWa_Z1EEdr1.webp",
-      "w": 400,
-      "h": 400
-    },
-    {
-      "id": "imp6",
-      "view": "assets/afrodita-6.D_qCxDm1_Z16wq47.webp",
-      "full": "assets/afrodita-6.D_qCxDm1_Z16wq47.webp",
-      "w": 400,
-      "h": 400
-    },
-    {
-      "id": "imp7",
-      "view": "assets/new-afrodita-2a.hq.webp",
-      "full": "assets/new-afrodita-2a.hqfull.webp",
+      "view": "assets/afrodita-1.CWBHp_Gy_1IDHBK.hq.webp",
+      "full": "assets/afrodita-1.CWBHp_Gy_1IDHBK.hqfull.webp",
       "w": 1800,
       "h": 1200
     },
     {
-      "id": "imp8",
-      "view": "assets/new-afrodita-3b.hq.webp",
-      "full": "assets/new-afrodita-3b.hqfull.webp",
+      "id": "imp2",
+      "view": "assets/afrodita-2.D7K9LohQ_Z1AoPpV.hq.webp",
+      "full": "assets/afrodita-2.D7K9LohQ_Z1AoPpV.hqfull.webp",
       "w": 1135,
       "h": 1800
     },
     {
-      "id": "imp9",
-      "view": "assets/new-afrodita-teodora-simova.hq.webp",
-      "full": "assets/new-afrodita-teodora-simova.hqfull.webp",
+      "id": "imp3",
+      "view": "assets/afrodita-3.Bm9YRO08_Z8VpjY.hq.webp",
+      "full": "assets/afrodita-3.Bm9YRO08_Z8VpjY.hqfull.webp",
       "w": 1800,
       "h": 1202
     },
     {
-      "id": "imp10",
-      "view": "assets/new-afrodita-all-covered.hq.webp",
-      "full": "assets/new-afrodita-all-covered.hqfull.webp",
+      "id": "imp4",
+      "view": "assets/afrodita-4.DS-y0XT1_ZdjTio.hq.webp",
+      "full": "assets/afrodita-4.DS-y0XT1_ZdjTio.hqfull.webp",
+      "w": 1800,
+      "h": 1202
+    },
+    {
+      "id": "imp5",
+      "view": "assets/afrodita-5.DdJeFQWa_Z1EEdr1.hq.webp",
+      "full": "assets/afrodita-5.DdJeFQWa_Z1EEdr1.hqfull.webp",
       "w": 1800,
       "h": 1200
+    },
+    {
+      "id": "imp6",
+      "view": "assets/afrodita-6.D_qCxDm1_Z16wq47.hq.webp",
+      "full": "assets/afrodita-6.D_qCxDm1_Z16wq47.hqfull.webp",
+      "w": 1800,
+      "h": 1800
     }
   ],
   "assetDir": "assets/posts/stage-if-afrodita-is-a-monster",
