@@ -86,6 +86,13 @@
       "full": "assets/new-afrodita-teodora-simova.hqfull.webp",
       "w": 1800,
       "h": 1202
+    },
+    {
+      "id": "imp10",
+      "view": "assets/new-afrodita-all-covered.hq.webp",
+      "full": "assets/new-afrodita-all-covered.hqfull.webp",
+      "w": 1800,
+      "h": 1200
     }
   ],
   "assetDir": "assets/posts/stage-if-afrodita-is-a-monster",
