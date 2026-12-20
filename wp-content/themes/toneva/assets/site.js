@@ -147,11 +147,12 @@ function setUpGallery(gallery) {
 }
 document.querySelectorAll(".gallery-component-wrapper").forEach(setUpGallery);
 
-/* Contact form: sends the message with FormSubmit to the address below. */
+/* Contact form: sends the message with FormSubmit to the address set under
+   Footer in WordPress (the form's data-to). */
 (function () {
   var form = document.getElementById("contact-form");
   if (!form) return;
-  var TO = "contact@ralitzatoneva.com";
+  var TO = form.dataset.to;
   var status = document.getElementById("cf-status");
   var button = form.querySelector("button");
   function value(id) { return document.getElementById(id).value; }
