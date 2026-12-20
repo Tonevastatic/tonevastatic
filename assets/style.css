@@ -38,7 +38,7 @@ a.card .card-title h3{width:fit-content;max-width:100%;padding-bottom:.25em;back
 a.card:hover .card-title h3,a.card:focus-visible .card-title h3{background-size:100% 1px}
 @media (prefers-reduced-motion:reduce){a.card .card-title h3,a.card img{transition:none}}
 /* build marker: its colour changes with every push (change the hue below) */
-.build-mark{--hue:220;font-size:.8em;line-height:1;padding:0!important;color:hsl(var(--hue) 70% 45%);list-style:none;user-select:none}
+.build-mark{--hue:35;font-size:.8em;line-height:1;padding:0!important;color:hsl(var(--hue) 70% 45%);list-style:none;user-select:none}
 .build-mark .build-ver{font-size:.9em;letter-spacing:.02em;opacity:.85}
 
 /* landing page: title of the featured post */

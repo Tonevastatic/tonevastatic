@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.14.b (2026-12-20)
+Moved the site, with its full history, to the new GitHub account: Tonevastatic/tonevastatic (Pages: tonevastatic.github.io/tonevastatic). No content changes. The ⇴ mark is amber this time.
+
 ## 1.13.b (2026-12-19)
 Published the Afrodita draft as a live Stage post (If Aphrodite was a Monster) with all 6 images in high quality; the temporary duplicates added in 1.11.b/1.12.b were removed.
 
