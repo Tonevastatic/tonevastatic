@@ -75,6 +75,13 @@ function setUpGallery(gallery) {
     if (!image) return;
     big.setAttribute("src", image.dataset.full || image.src);
     big.dataset.index = String(index);
+    var caption = modal.querySelector(".modal-caption");
+    if (!caption) {
+      caption = document.createElement("p");
+      caption.className = "modal-caption";
+      modal.appendChild(caption);
+    }
+    caption.textContent = image.dataset.caption || "";
     prevButton.style.display = index === 0 ? "none" : "flex";
     nextButton.style.display = index === last ? "none" : "flex";
   }
@@ -193,49 +200,4 @@ document.querySelectorAll(".gallery-component-wrapper").forEach(setUpGallery);
       })
       .then(function () { button.disabled = false; });
   });
-})();
-
-/* The message of the last upload to GitHub, in the footer: the commit
-   message of the newest version GitHub Pages has finished putting online.
-   Kept for two minutes per tab, so browsing does not ask GitHub every time. */
-(function () {
-  var item = document.querySelector(".upload-message[data-repo]");
-  if (!item || !window.fetch) return;
-  var api = "https://api.github.com/repos/" + item.dataset.repo;
-  var KEY = "toneva-upload";
-
-  function show(upload) {
-    item.textContent = upload.message;
-    item.title = upload.date ? new Date(upload.date).toLocaleString() : "";
-    item.hidden = false;
-  }
-  function get(url) {
-    return fetch(url, { headers: { Accept: "application/vnd.github+json" } }).then(function (r) {
-      if (!r.ok) throw new Error(r.status);
-      return r.json();
-    });
-  }
-  // The newest deployment whose last status is "success", among the latest few.
-  function liveDeployment(list, i) {
-    if (i >= list.length) return Promise.reject(new Error("none live"));
-    return get(list[i].statuses_url + "?per_page=1").then(function (statuses) {
-      return statuses.length && statuses[0].state === "success" ? list[i] : liveDeployment(list, i + 1);
-    });
-  }
-
-  try {
-    var saved = JSON.parse(sessionStorage.getItem(KEY) || "null");
-    if (saved && Date.now() - saved.at < 120000) return show(saved);
-  } catch (e) {}
-
-  get(api + "/deployments?environment=github-pages&per_page=4")
-    .then(function (list) { return liveDeployment(list, 0); })
-    .then(function (deployment) { return get(api + "/commits/" + deployment.sha); })
-    .catch(function () { return get(api + "/commits/HEAD"); }) // no Pages deployments: the newest commit
-    .then(function (commit) {
-      var upload = { message: commit.commit.message.split("\n")[0], date: commit.commit.committer.date, at: Date.now() };
-      try { sessionStorage.setItem(KEY, JSON.stringify(upload)); } catch (e) {}
-      show(upload);
-    })
-    .catch(function () {}); // GitHub not reachable: nothing is shown
 })();
