@@ -168,36 +168,40 @@ document.querySelectorAll(".gallery-component-wrapper").forEach(setUpGallery);
     event.preventDefault();
     if (value("cf-honey")) return; // filled in by spam robots only
     if (!form.checkValidity()) { form.reportValidity(); return; }
-    button.disabled = true;
-    status.className = "contact-status";
-    status.textContent = form.dataset.sending;
+    // The visitor does not wait for the sending service (it can be slow): the form says
+    // "sent" at once and the message goes on in the background, also if the page is
+    // closed (keepalive). If it fails while the visitor is still here, their text is put
+    // back and the form says it was not sent, with the address to write to.
+    var sent = { email: value("cf-email"), subject: value("cf-subject"), message: value("cf-message") };
+    var data = new URLSearchParams({
+      email: sent.email,
+      subject: sent.subject,
+      message: sent.message,
+      _subject: sent.subject,
+      _replyto: sent.email,
+      _template: "table",
+      _captcha: "false"
+    });
+    form.reset();
+    status.className = "contact-status ok";
+    status.textContent = form.dataset.sent;
     fetch("https://formsubmit.co/ajax/" + TO, {
       method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({
-        email: value("cf-email"),
-        subject: value("cf-subject"),
-        message: value("cf-message"),
-        _subject: value("cf-subject"),
-        _replyto: value("cf-email"),
-        _template: "table",
-        _captcha: "false"
-      })
+      headers: { Accept: "application/json" }, // a plain form post: no extra round trip first
+      body: data,
+      keepalive: true
     })
       .then(function (response) {
         return response.json().then(function (json) {
           if (!response.ok || json.success === "false" || json.success === false) throw new Error("not sent");
         });
       })
-      .then(function () {
-        form.reset();
-        status.className = "contact-status ok";
-        status.textContent = form.dataset.sent;
-      })
       .catch(function () {
+        document.getElementById("cf-email").value = sent.email;
+        document.getElementById("cf-subject").value = sent.subject;
+        document.getElementById("cf-message").value = sent.message;
         status.className = "contact-status err";
         status.textContent = form.dataset.notSent;
-      })
-      .then(function () { button.disabled = false; });
+      });
   });
 })();
